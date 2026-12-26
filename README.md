@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Data Pipeline](https://stripe.com)**  
-
-  Managed zero-ETL financial data sync streaming complete, up-to-date Stripe payments, payouts, subscriptions, invoices, and balance transactions directly into Snowflake, Amazon Redshift, BigQuery, and Databricks.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Zero-maintenance automated ELT platform offering 500+ pre-built connectors for Stripe, NetSuite, SAP, QuickBooks, Xero, Salesforce, and banking/ERP databases with automatic schema migrations.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud ELT service built on the open-source Airbyte catalog featuring 350+ connectors, an AI-assisted low-code Connector Builder, and automated incremental syncs into warehouses and Iceberg lakes.
-
-
-
-- **[Stitch (by Qlik Talend)](https://stitchdata.com)**  
-
-  Cloud-first, developer-friendly ETL service built on the open-source Singer specification rapidly replicating SaaS billing, CRM, and database records into cloud data warehouses.
-
-
-
-- **[Rivery (by Boomi)](https://rivery.io)**  
-
-  Cloud SaaS ELT and data orchestration platform combining pre-built financial/marketing connectors, Python/SQL transformations, and multi-environment CI/CD workflows.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native data integration and transformation platform featuring visual ELT pipelines, pushdown SQL execution on Snowflake/Databricks/BigQuery, and AI-assisted pipeline building.
-
-
-
-- **[Meltano (Arch Cloud & Enterprise)](https://meltano.com)**  
-
-  Git-native DataOps and ELT platform built around Singer connectors and `dbt` enabling engineering teams to version-control, test, and deploy financial data pipelines via CI/CD.
-
-
-
-- **[Weld](https://weld.app)**  
-
-  All-in-one cloud ELT and reverse-ETL platform uniting SaaS/accounting data connectors, SQL modeling, and operational metric syncs back into CRMs and financial tools.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and streaming CDC/ETL platform unifying sub-second database replication, SaaS connectors, and continuous stateful transformations into warehouses and Kafka.
-
-
-
-- **[Hevo Data](https://hevodata.com)**  
-
-  No-code, automated real-time ELT data pipeline platform offering 150+ pre-built connectors for payment gateways, ERPs, databases, and SaaS applications with automated schema mapping.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Data Pipeline](https://stripe.com)** | Managed zero-ETL financial data sync streaming Stripe payments, payouts, subscriptions, invoices, and balance transactions into Snowflake, Redshift, BigQuery, Databricks, and Postgres. | ~$109/mo (warehouse sync, up to 1,000 charges) or $0.0045/row (Postgres) | 30-day free trial (warehouse sync); 5,000 rows/mo free forever (Postgres sync) | $159B valuation (Feb 2026); ~$6.8B est. annual net revenue |
+| **[Fivetran](https://fivetran.com)** | Zero-maintenance automated ELT platform offering 500+ pre-built connectors for Stripe, NetSuite, SAP, QuickBooks, Xero, Salesforce, and banking/ERP databases with automatic schema migrations. | $5/mo minimum per paid connection; ~$495 per 1M MAR (Standard) | Free forever up to 500,000 MAR/mo, 3,500 Activations MAR/mo, and 5,000 MMR/mo | $5.6B valuation (Series D); ~$600M combined ARR (post-dbt Labs merger) |
+| **[Stitch (by Qlik Talend)](https://stitchdata.com)** | Cloud-first, developer-friendly ETL service built on the open-source Singer specification rapidly replicating SaaS billing, CRM, and database records into cloud data warehouses. | $100/mo (Standard, 5M rows/mo, 1 destination, up to 10 sources) | 14-day free trial with unlimited rows and all integrations (no card required) | Parent Qlik ($3B) & Talend ($2.4B) merged; >$200M combined Cloud ARR |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native data integration and transformation platform featuring visual ELT pipelines, pushdown SQL execution on Snowflake/Databricks/BigQuery, and AI-assisted pipeline building. | ~$1,000/mo (~$2.00–$3.50/credit; 1–3 credits/task hr) | 14-day free trial with 500 free credits | $1.5B valuation (Series E); $90.1M annual revenue (FY2026) |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud ELT service built on the open-source Airbyte catalog featuring 350+ connectors, an AI-assisted low-code Connector Builder, and automated incremental syncs into warehouses and Iceberg lakes. | $20/mo (Standard, includes 5 base credits; $5 per extra credit) | 14-day free trial with 400 trial credits (~100 GB syncs, no card required) | $1.5B valuation (Series B); ~$10M–$20M est. ARR |
+| **[Rivery (by Boomi)](https://rivery.io)** | Cloud SaaS ELT and data orchestration platform combining pre-built financial/marketing connectors, Python/SQL transformations, and multi-environment CI/CD workflows. | $0.90 per BDU credit (Pay-As-You-Go; ~1 credit/100 MB or ~0.5/API run) | 14-day free trial or up to 1,000 free credits (~$1,200 value) | Parent Boomi ~$1B ARR; Rivery standalone ~$15M–$21M est. revenue |
+| **[Hevo Data](https://hevodata.com)** | No-code, automated real-time ELT data pipeline platform offering 150+ pre-built connectors for payment gateways, ERPs, databases, and SaaS applications with automated schema mapping. | $265/mo billed annually ($299/mo monthly) for up to 5M events/mo | Free forever up to 1M events/mo (limited sources, 1-hr sync); 14-day trial on paid tiers | $100M–$500M est. valuation; ~$45M–$80M est. ARR ($44.5M raised) |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and streaming CDC/ETL platform unifying sub-second database replication, SaaS connectors, and continuous stateful transformations into warehouses and Kafka. | $0.50/GB moved + $100/mo per connector instance (first 6) | Free forever (Developer): up to 10 GB/mo and 2 connector instances | $68M–$250M est. valuation; ~$1.6M–$3.4M est. ARR ($24M raised) |
+| **[Meltano (Arch Cloud & Enterprise)](https://meltano.com)** | Git-native DataOps and ELT platform built around Singer connectors and `dbt` enabling engineering teams to version-control, test, and deploy financial data pipelines via CI/CD. | £12,000/yr (Starter, 200 compute hrs/mo); self-hosted Core is $0 | 30-day free trial with 100 compute hours (no card required); Core is MIT open-source | $12.4M total funding; ~$1M–$10M est. revenue |
+| **[Weld](https://weld.app)** | All-in-one cloud ELT and reverse-ETL platform uniting SaaS/accounting data connectors, SQL modeling, and operational metric syncs back into CRMs and financial tools. | $99/mo billed annually (Basic: 1 user, 2 connectors, daily syncs) | 14-day free trial on all standard plans (Basic, Premium, Business) | $6.94M total funding; ~$500K–$1M est. revenue |
 
 
 
